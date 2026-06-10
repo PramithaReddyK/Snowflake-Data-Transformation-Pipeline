@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,cost_price,sku,is_active,created_at,updated_at
+1,Wireless Headphones,Electronics,79.99,32.00,ELEC-WH-001,true,2023-01-10,2024-03-01
+2,Running Shoes,Footwear,120.00,48.00,FOOT-RS-002,true,2023-01-15,2024-02-15
+3,Yoga Mat,Sports,35.00,12.00,SPRT-YM-003,true,2023-02-01,2024-01-20
+4,Coffee Maker,Kitchen,89.99,36.00,KITCH-CM-004,true,2023-02-10,2024-03-10
+5,Laptop Stand,Office,49.99,18.00,OFFC-LS-005,true,2023-03-01,2024-02-28
+6,Water Bottle,Sports,24.99,8.00,SPRT-WB-006,true,2023-03-15,2024-03-05
+7,Desk Lamp,Office,39.99,15.00,OFFC-DL-007,true,2023-04-01,2024-01-10
+8,Bluetooth Speaker,Electronics,59.99,22.00,ELEC-BS-008,true,2023-04-10,2024-02-20
+9,Leather Wallet,Accessories,45.00,14.00,ACCS-LW-009,true,2023-05-01,2024-03-15
+10,Sunglasses,Accessories,65.00,20.00,ACCS-SG-010,true,2023-05-15,2024-01-30
+11,Smart Watch,Electronics,199.99,85.00,ELEC-SW-011,true,2023-06-01,2024-03-20
+12,Backpack,Accessories,75.00,28.00,ACCS-BP-012,true,2023-06-15,2024-02-10
+13,Kitchen Knife Set,Kitchen,110.00,42.00,KITCH-KS-013,true,2023-07-01,2024-01-15
+14,Foam Roller,Sports,29.99,10.00,SPRT-FR-014,true,2023-07-15,2024-03-08
+15,Mechanical Keyboard,Electronics,149.99,60.00,ELEC-MK-015,true,2023-08-01,2024-02-25
+16,Hiking Boots,Footwear,155.00,62.00,FOOT-HB-016,true,2023-08-15,2024-01-05
+17,Air Purifier,Kitchen,129.99,52.00,KITCH-AP-017,false,2023-09-01,2024-03-12
+18,Resistance Bands,Sports,19.99,6.00,SPRT-RB-018,true,2023-09-15,2024-02-05
+19,Notebook Set,Office,18.99,5.00,OFFC-NS-019,true,2023-10-01,2024-03-18
+20,Portable Charger,Electronics,39.99,14.00,ELEC-PC-020,true,2023-10-15,2024-01-25
